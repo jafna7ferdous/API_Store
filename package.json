@@ -1,0 +1,6 @@
+{
+  "name": "my-api-store",
+  "version": "1.0.0",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "mysql2": "^3.11.0" }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My API Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body hidden>
+  <header>
+    <h1>My API Store</h1>
+    <div>
+      <span id="welcome"></span>
+      <button id="logout-button">Log out</button>
+    </div>
+  </header>
+
+  <section class="banner">
+    <h2>Find your next phone</h2>
+    <p>Search, see details and add phones to your cart.</p>
+  </section>
+
+  <main>
+    <p class="message" id="message"></p>
+
+    <h2>Search Your Phone</h2>
+    <form class="search" id="search-form">
+      <input type="search" id="search-input" placeholder="Example: iPhone">
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="cards" id="product-list"></div>
+    <button id="show-all-button" hidden>Show All Results</button>
+
+    <h2>My Cart</h2>
+    <ul id="cart-list"></ul>
+    <h3 id="cart-total"></h3>
+  </main>
+
+  <dialog id="details-box">
+    <h3 id="details-title"></h3>
+    <p id="details-text"></p>
+    <form method="dialog"><button>Close</button></form>
+  </dialog>
+
+  <footer>
+    <h3>My API Store</h3>
+    <p>CSE 3200 Web Programming Project</p>
+    <p>Product data from DummyJSON</p>
+  </footer>
+
+  <script src="js/utils.js"></script>
+  <script src="js/store.js"></script>
+</body>
+</html>
